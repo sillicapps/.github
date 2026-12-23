@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="main/banner.png" width="100%" alt="Sillicapps Banner">
+  <img src="https://githubusercontent.com" width="100%" alt="Sillicapps Banner">
 </p>
