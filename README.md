@@ -5,7 +5,9 @@
 # Now I know what you're thinking...
 
 **Why are you making apps in vibecoding?**
+
 **Is it really safe?**
+
 **What IS sillicapps?**
 
 Well, it's about **safety**!
@@ -16,5 +18,6 @@ Unlike other companies, I, yes, **I** just make apps for fun and safety. We're n
 **turnip**
 more apps coming soon!
 
-need support? email us at `sillicapps@googlegroups.com`
+need support? email us at `sillicapps@googlegroups.com`!
+
 by the way, i make the designs myself then vibecode it.
