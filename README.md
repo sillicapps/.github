@@ -17,3 +17,4 @@ Unlike other companies, I, yes, **I** just make apps for fun and safety. We're n
 more apps coming soon!
 
 need support? email us at `sillicapps@googlegroups.com`
+by the way, i make the designs myself then vibecode it.
